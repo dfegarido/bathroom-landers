@@ -1,6 +1,6 @@
 import React from 'react';
 import LeadForm from './LeadForm';
-import { Star } from 'lucide-react';
+import { Star, Phone } from 'lucide-react';
 
 const Hero: React.FC = () => {
   return (
@@ -8,7 +8,7 @@ const Hero: React.FC = () => {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img 
-          src="https://picsum.photos/1920/1080" 
+          src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?q=80&w=2000&auto=format&fit=crop" 
           alt="Modern Bathroom" 
           className="w-full h-full object-cover"
         />
@@ -47,10 +47,25 @@ const Hero: React.FC = () => {
                 </li>
               ))}
             </ul>
+
+            {/* Mobile Only Call CTA */}
+            <div className="md:hidden pt-6">
+                <a href="tel:+18005550199" className="flex items-center justify-center w-full bg-brand-600 text-white text-xl font-heading font-bold py-5 rounded-full shadow-xl hover:bg-brand-700 transition-all transform active:scale-95 animate-[bounce_2s_infinite]">
+                    <Phone className="w-6 h-6 mr-3" />
+                    Call For Free Quote
+                </a>
+                <div className="mt-3 flex justify-center items-center gap-2 text-sm text-gray-600 font-medium">
+                    <span className="relative flex h-3 w-3">
+                      <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                      <span className="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
+                    </span>
+                    Live Agents Available Now
+                </div>
+            </div>
           </div>
 
-          {/* Right Content - Form */}
-          <div className="flex justify-center md:justify-end" id="quote">
+          {/* Right Content - Form (DESKTOP ONLY) */}
+          <div className="hidden md:flex justify-end" id="quote">
             <LeadForm />
           </div>
 

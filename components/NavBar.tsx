@@ -13,12 +13,10 @@ const NavBar: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           {/* Logo */}
-          <div className="flex items-center">
-            <span className="text-2xl md:text-3xl font-heading font-extrabold text-brand-700">
-              Homezies
-            </span>
-            <span className="hidden md:block ml-2 text-sm text-gray-500 font-medium tracking-wide">
-              | Bathroom Remodeling
+          <div className="flex items-center gap-3">
+            <img src="https://homezies.com/wp-content/uploads/2025/05/logo-v2.webp" alt="Homezies" className="h-8 md:h-10 w-auto" />
+            <span className="hidden md:block text-sm text-gray-400 font-medium tracking-wide border-l border-gray-300 pl-3">
+              Bathroom Remodeling
             </span>
           </div>
 
